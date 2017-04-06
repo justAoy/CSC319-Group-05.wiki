@@ -19,5 +19,5 @@ Sequence Diagram | 22 Mar 2017 | Move to Doing | Kop
 Activity Diagram | 24 Mar 2017 | Moved to Done | Kan
 Use Case Diagram | 24 Mar 2017 | Moved to Done | Kop
 Class Diagram | 24 Mar 2017 | Moved to Done | Aoy
-Sequence Diagram |  25 Mar 2017 | Moved to Checking | Kop
+Sequence Diagram |  25 Mar 2017 | Moved to Checking | Aoy
 
