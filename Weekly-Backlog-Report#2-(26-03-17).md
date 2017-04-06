@@ -1,4 +1,4 @@
-
+![Burn down Chart](https://postimg.org/image/60yuaje0n/)
 ------------------------------------------------------
 
 Day | Sprint | Date | Add | Done/Archived | Remain
