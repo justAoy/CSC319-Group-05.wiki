@@ -1,7 +1,6 @@
 1. Mr.Jukrapop Kongkaew(Kop) 
    - Gave advice about coding
-   - Completed checking Step 3 and 4
-   - Check Step 5
+   - Completed checking Step 3, 4 and 5
 
 ---------------------------------------------
 
